@@ -20,6 +20,11 @@ Follow the official AMD ROCm installation instructions found [here](https://docs
 
 Follow the instructions found on the [main page](https://github.com/oobabooga/text-generation-webui) of it.
 
+If using the latest pytorch (2.0.0 as of writing) does not work at the end of this guide, uninstall it and install this older version (1.13.1) instead:
+```
+pip install torch==1.13.1+rocm5.2 torchvision==0.14.1+rocm5.2 torchaudio==0.13.1 --extra-index-url https://download.pytorch.org/whl/rocm5.2
+```
+
 ### Step 2: Install GPTQ-For-LLaMA-ROCm
 
 Clone this repository inside a "repositories" folder at the root of Text Generation.
@@ -44,7 +49,7 @@ Here are some links for ready to use 4bit models you can use:
 
 ### Step 4: Run Text Generation
 If the model does not use groupsize:
-```bash
+```
 python server.py --model <model-folder-name> --wbits 4 
 ```
 If the model does use groupsize:
