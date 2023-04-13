@@ -61,7 +61,7 @@ That is it, enjoy!
 ***
 ## CPU Offloading
 
-`--auto-devices` to automatically offload model layers does not work with GPTQ-For-LLaMA, use `--prelayer <number>` instead. Replace the number with how many model layers you want to use use on your GPU, the rest will get offloaded to CPU RAM. So the command goes like this:
+`--auto-devices` to automatically offload model layers does not work with GPTQ-For-LLaMA, use `--pre_layer <number>` instead. Replace the number with how many model layers you want to use use on your GPU, the rest will get offloaded to CPU RAM. So the command goes like this:
 ```
 python server.py --model <model-folder-name> --wbits 4 --groupsize 128 --per_layer <number>
 ```
